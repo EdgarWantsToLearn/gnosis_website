@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/c/Users/Edgar Rajau/OneDrive/Bureau/Bureau/claude/code/gnosis_website\" && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --use-npm 2>&1)",
+      "Bash(cd \"/c/Users/Edgar Rajau/OneDrive/Bureau/Bureau/claude/code\" && echo \"no\" | npx create-next-app@latest gnosis_temp --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --use-npm 2>&1)",
+      "Bash(cd \"/c/Users/Edgar Rajau/OneDrive/Bureau/Bureau/claude/code\" && cp -r gnosis_temp/.gitignore gnosis_temp/eslint.config.mjs gnosis_temp/next.config.ts gnosis_temp/next-env.d.ts gnosis_temp/package.json gnosis_temp/package-lock.json gnosis_temp/postcss.config.mjs gnosis_temp/README.md gnosis_temp/tsconfig.json gnosis_website/ && cp -r gnosis_temp/public gnosis_temp/src gnosis_website/ 2>&1)",
+      "Bash(tail:*)",
+      "Bash(cd:*)",
+      "Bash(cd \"/c/Users/Edgar Rajau/OneDrive/Bureau/Bureau/claude/code/gnosis_website\" && npx next build 2>&1)"
+    ]
+  }
+}
